@@ -1,0 +1,1 @@
+The project aims to develop a predictive model and other useful products for the [Rohlik Sales Forecasting Challenge](https://www.kaggle.com/competitions/rohlik-sales-forecasting-challenge-v2/overview). It aims to adopt xtreme programming methodology. 
