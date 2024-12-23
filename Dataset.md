@@ -12,7 +12,7 @@ The task is to forecast the sales column for a given id, constructed from unique
 calendar.csv: Some columns are already in the train data but there are additional rows in this file for dates where some warehouses could be closed due to public holiday or Sunday and therefore they are not in the train set <br>
 inventory.csv: Same products across all warehouses share same product unique id and name, but have different unique id
 
-#### Columns Description
+***Columns Description*** <br>
 ***sales_train.csv and sales_test.csv*** <br>
 * unique_id - unique id for inventory
 * date - date
