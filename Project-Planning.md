@@ -1,4 +1,3 @@
-### Product Manager
 #### Vision Statement
 ***What the project should accomplish?***<br>
 - Develop a predictive model to predict sales of each selected warehouse inventory for next 14 days using historical sales data from Aug 2020-June 2024. <br>
