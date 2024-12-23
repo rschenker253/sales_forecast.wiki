@@ -1,15 +1,17 @@
 ### Product Manager
 #### Vision Statement
 ***What the project should accomplish?***<br>
-Develop a predictive model to predict sales of each selected warehouse inventory for next 14 days using historical sales data from Aug 2020-June 2024. <br>
-Build other products that can be useful for the team as well. <br>
+- Develop a predictive model to predict sales of each selected warehouse inventory for next 14 days using historical sales data from Aug 2020-June 2024. <br>
+- Build other products that can be useful for the team as well. <br>
 
 ***Why is it valuable?***<br> 
-Accurate sales forecasts are crucial for planning process, supply chain processes, delivery logistics and inventory management. By optimizing forecasts, we can minimize waste and streamline operations, making our e-grocery services more sustainable and efficient. It aims to enhance customer service and contribute to Rohlik mission of sustainable and efficient e-grocery delivery.
+- Accurate sales forecasts are crucial for planning process, supply chain processes, delivery logistics and inventory management. 
+- By optimizing forecasts, we can minimize waste and streamline operations, making our e-grocery services more sustainable and efficient.
+- It aims to enhance customer service and contribute to Rohlik mission of sustainable and efficient e-grocery delivery.
 
 #### User Stories
 ***How to write user stories?***<br> 
-Format: As a (role), i want (goal), so that (reason) <br>
+As a (role), i want (goal), so that (reason) <br>
 Role: User of the product. <br>
 Goal: What do they want from the product. <br> 
 Reason: Why the user wants it. <br>
