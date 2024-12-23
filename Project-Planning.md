@@ -10,6 +10,10 @@
 - It aims to enhance customer service and contribute to Rohlik mission of sustainable and efficient e-grocery delivery.
 
 #### User Stories
+***Purpose of user stories?***<br> 
+It is to articulate how a software feature will provide value to the customer. <br>
+After reading a user story, the team knows why they are building, what they're building, and what value it creates.
+<br><br>
 ***How to write user stories?***<br> 
 As a (role), i want (goal), so that (reason) <br>
 Role: User of the product. <br>
@@ -56,7 +60,6 @@ Reason: Why the user wants it. <br>
 - Dashboard should consist of key sales metrics. <br>
 - Dashboard should be updated regularly with the latest sales data. <br>
 
-#### User Stories Analysis
 ***How to analyse user stories?***<br> 
 - Independent: User Stories should be written so they can be developed and tested independently of other stories.<br> 
 - Negotiable: User Stories should be flexible and be amended when asked by the customer.<br> 
@@ -80,4 +83,14 @@ Timeboxed plan will be more suitable as i'm not sure what other products can be 
 Release Goal: Build a predictive model by 30 Dec 2024 and build other products by 6 Jan 2025. <br>
 Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 
-
+| Phase | Task | Estimated Date |
+|-------|------|----------------|
+|       |      |                |
+|       |      |                |
+|       |      |                |
+|       |      |                |
+|       |      |                |
+|       |      |                |
+|       |      |                |
+|       |      |                |
+|       |      |                |
