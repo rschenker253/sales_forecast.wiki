@@ -3,10 +3,10 @@ The project aims to develop a predictive model and other useful products for the
 Rohlik Group, a leading European e-grocery innovator, is revolutionizing the food retail industry. We operate across 11 warehouses in Czech Republic, Germany, Austria, Hungary, and Romania. 
 This challenge focuses on predicting the sales of each selected warehouse inventory for next 14 days using historical sales data.
 
-#### Evaluation
+***Evaluation*** <br>
 Submissions are evaluated on Weighted Mean Absolute Error (WMAE) between the predicted sales and the actual sales. Weights for the test evaluation can be found in the Data section.
 
-#### Submission file
+***Submission file*** <br>
 For each ID in the test set, you must predict a probability for the TARGET variable. <br> 
 The file should contain a header and have the following format:
 | id              | sales_hat |
