@@ -13,7 +13,7 @@ calendar.csv: Some columns are already in the train data but there are additiona
 inventory.csv: Same products across all warehouses share same product unique id and name, but have different unique id
 
 #### Columns Description
-##### sales_train.csv and sales_test.csv
+***sales_train.csv and sales_test.csv*** <br>
 * unique_id - unique id for inventory
 * date - date
 * warehouse - warehouse name
@@ -23,14 +23,14 @@ inventory.csv: Same products across all warehouses share same product unique id 
 * availability - proportion of the day that the inventory was available to customers. The inventory doesn't need to be available at all times. A value of 1 means it was available for the entire day. This column is missing in test.csv as it is not known at the moment of making the prediction.
 * type_0_discount, type_1_discount, … - Rohlik is running different types of promo sale actions, these show the percentage of the original price during promo ((original price - current_price) / original_price). Multiple discounts with different type can be run at the same time, but always the highest possible discount among these types is used for sales. Negative discount value should be interpreted as no discount.
 
-##### inventory.csv
+***inventory.csv*** <br>
 * unique_id - inventory id for a single keeping unit
 * product_unique_id - product id, inventory in each warehouse has the same product unique id (same products across all warehouses has the same product id, but different unique id)
 * name - inventory id for a single keeping unit
 * L1_category_name, L2_category_name, … - name of the internal category, the higher the number, the more granular information is present
 * warehouse - warehouse name
 
-##### calendar.csv
+***calendar.csv*** <br>
 * warehouse - warehouse name
 * date - date
 * holiday_name - name of public holiday if any holiday - 0/1 indicating the presence of holidays
@@ -38,6 +38,6 @@ inventory.csv: Same products across all warehouses share same product unique id 
 * winter_school_holidays - winter school holidays
 * school_holidays - school holidays
 
-##### test_weights.csv
+***test_weights.csv*** <br>
 * unique_id - inventory id for a single keeping unit
 * weight - weight used for final metric computation
