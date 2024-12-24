@@ -79,20 +79,30 @@ Reason: Why the user wants it. <br>
 ***Scopeboxed or Timeboxed plan?***<br> 
 Timeboxed plan will be more suitable as i'm not sure what other products can be developed besides a predictive model and working within a deadline makes the project more efficient.
 
-Release Goal: Build a predictive model by 30 Dec 2024 and build other products by 6 Jan 2025. <br>
+Release Goal: Build a predictive model by 30 Dec 2024 and build other products by 7 Jan 2025. <br>
 Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 
-| Phase | Task | Estimated Date |
-|-------|------|----------------|
-|       |      |                |
-|       |      |                |
-|       |      |                |
-|       |      |                |
-|       |      |                |
-|       |      |                |
-|       |      |                |
-|       |      |                |
-|       |      |                |
+| Task                      | Estimated Date |
+|---------------------------|----------------|
+| Vision Statement          | 23 Dec         |
+| User Stories              | 23 Dec         |
+| Release Plan              | 24 Dec         |
+| Kanban board              | 24 Dec         |
+| Version Control Setup     | 24 Dec         |
+| Coding Standards          | 24 Dec         |
+| Testing                   | -              |
+| CI/CD with Github Actions | -              |
+| Refactoring               | -              |
+| Documentation             | -              |
+| Data Pipeline             | 25 Dec         |
+| Data Preprocessing        | 27 Dec         |
+| EDA Analysis              | 29 Dec         |
+| Model Selection           | 30 Dec         |
+| Evaluate Model            | 30 Dec         |
+| ML API                    | 1 Jan          |
+| Dashboard                 | 2 Jan          |
+| Retail Sector Analysis    | 3 Jan          |
+| Financial Modeling        | 4 Jan          |
+| Chatbot                   | 7 Jan          |
 
-#### Github board
 
