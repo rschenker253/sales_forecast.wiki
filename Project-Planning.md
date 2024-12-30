@@ -1,12 +1,51 @@
-#### Vision Statement
-***What the project should accomplish?***<br>
+#### Problem Statement
+***What are we building? ***<br>
 - Develop a predictive model to predict sales of each selected warehouse inventory for next 14 days using historical sales data from Aug 2020-June 2024. <br>
 - Build other products that can be useful for the team as well. <br>
 
-***Why is it valuable?***<br> 
+***Why are we building this? ***<br> 
 - Accurate sales forecasts are crucial for planning process, supply chain processes, delivery logistics and inventory management. 
-- By optimizing forecasts, we can minimize waste and streamline operations, making our e-grocery services more sustainable and efficient.
-- It aims to enhance customer service and contribute to Rohlik mission of sustainable and efficient e-grocery delivery.
+- Minimize waste and streamline operations, making our e-grocery services more sustainable and efficient.
+- Enhance customer service and contribute to Rohlik mission of sustainable and efficient e-grocery delivery.
+
+#### Business Model 
+***What is the business about?***<br> 
+Rohlik Group is an online grocery store in Europe.
+
+***Purpose of Business Model Canvas***<br>
+Able to explain the business model at one glance.
+
+***9 Components of a Business Model Canvas***<br>
+| Component              | Description                                              |
+|------------------------|----------------------------------------------------------|
+| Customer Segments      | Who are your target customers?                           |
+| Value Propositions     | What value do you provide to your customers?             |
+| Channels               | How do you let your customers know your value?           |
+| Customer Relationships | How do we retain, grow our customer base?                |
+| Revenue Streams        | How does the business earn money?                        |
+| Key Resources          | What are the resources to make your business model work? |
+| Key Activities         | Most important tasks to provide value to customers       |
+| Key Partnerships       | Key Partners? Key Suppliers?                             |
+| Cost Structure         | Major costs incurred to operate the business             |
+
+***Customer Segments***<br>
+- Seniors and disabled customers
+- Corporate customers for meetings or company events
+- Families
+- 
+
+***Value Propositions***<br>
+- Convenience of having groceries delivered to your doorstep within 1hr or on the same day
+***Channels***<br>
+***Customer Relationships***<br>
+***Revenue Streams***<br>
+***Key Resources  ***<br>
+***Key Activities***<br>
+***Key Partnerships ***<br>
+***Cost Structure***<br>
+
+
+
 
 #### User Stories
 ***Purpose of user stories?***<br> 
@@ -82,27 +121,26 @@ Timeboxed plan will be more suitable as i'm not sure what other products can be 
 Release Goal: Build a predictive model by 30 Dec 2024 and build other products by 7 Jan 2025. <br>
 Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 
-| Task                      | Estimated Date |
-|---------------------------|----------------|
-| Vision Statement          | 23 Dec         |
-| User Stories              | 23 Dec         |
-| Release Plan              | 24 Dec         |
-| Kanban board              | 24 Dec         |
-| Version Control Setup     | 24 Dec         |
-| Coding Standards          | 24 Dec         |
-| Testing                   | -              |
-| CI/CD with Github Actions | -              |
-| Refactoring               | -              |
-| Documentation             | -              |
-| Data Pipeline             | 25 Dec         |
-| Data Preprocessing        | 27 Dec         |
-| EDA Analysis              | 29 Dec         |
-| Model Selection           | 30 Dec         |
-| Evaluate Model            | 30 Dec         |
-| ML API                    | 1 Jan          |
-| Dashboard                 | 2 Jan          |
-| Retail Sector Analysis    | 3 Jan          |
-| Financial Modeling        | 4 Jan          |
-| Chatbot                   | 7 Jan          |
-
+| Task                      | Estimated Date | Status |
+|---------------------------|----------------|--------|
+| Vision Statement          | 23 Dec         |        |
+| User Stories              | 23 Dec         |        |
+| Release Plan              | 24 Dec         |        |
+| Kanban board              | 24 Dec         |        |
+| Version Control Setup     | 24 Dec         |        |
+| Coding Standards          | 24 Dec         |        |
+| Testing                   | -              |        |
+| CI/CD with Github Actions | -              |        |
+| Refactoring               | -              |        |
+| Documentation             | -              |        |
+| Data Pipeline             | 25 Dec         |        |
+| Data Preprocessing        | 27 Dec         |        |
+| EDA Analysis              | 29 Dec         |        |
+| Model Selection           | 30 Dec         |        |
+| Evaluate Model            | 30 Dec         |        |
+| ML API                    | 1 Jan          |        |
+| Dashboard                 | 2 Jan          |        |
+| Retail Sector Analysis    | 3 Jan          |        |
+| Financial Modeling        | 4 Jan          |        |
+| Chatbot                   | 7 Jan          |        |
 
