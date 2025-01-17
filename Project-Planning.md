@@ -1,9 +1,9 @@
 #### Problem Statement
-***What are we building? ***<br>
+***What are we building?***<br>
 - Develop a predictive model to predict sales of each selected warehouse inventory for next 14 days using historical sales data from Aug 2020-June 2024. <br>
 - Build other products that can be useful for the team as well. <br>
 
-***Why are we building this? ***<br> 
+***Why are we building this?***<br> 
 - Accurate sales forecasts are crucial for planning process, supply chain processes, delivery logistics and inventory management. 
 - Minimize waste and streamline operations, making our e-grocery services more sustainable and efficient.
 - Enhance customer service and contribute to Rohlik mission of sustainable and efficient e-grocery delivery.
@@ -28,24 +28,8 @@ Able to explain the business model at one glance.
 | Key Partnerships       | Key Partners? Key Suppliers?                             |
 | Cost Structure         | Major costs incurred to operate the business             |
 
-***Customer Segments***<br>
-- Seniors and disabled customers
-- Corporate customers for meetings or company events
-- Families
-- 
-
-***Value Propositions***<br>
-- Convenience of having groceries delivered to your doorstep within 1hr or on the same day
-***Channels***<br>
-***Customer Relationships***<br>
-***Revenue Streams***<br>
-***Key Resources  ***<br>
-***Key Activities***<br>
-***Key Partnerships ***<br>
-***Cost Structure***<br>
-
-
-
+***Rohlik Business Model Canvas***<br>
+![business_model_canvas_done_50](https://github.com/user-attachments/assets/75c7500d-1286-430e-9d34-94972649998a)
 
 #### User Stories
 ***Purpose of user stories?***<br> 
@@ -98,49 +82,31 @@ Reason: Why the user wants it. <br>
 - Dashboard should consist of key sales metrics. <br>
 - Dashboard should be updated regularly with the latest sales data. <br>
 
-***How to analyse user stories?***<br> 
-- Independent: User Stories should be written so they can be developed and tested independently of other stories.<br> 
-- Negotiable: User Stories should be flexible and be amended when asked by the customer.<br> 
-- Valuable: User Stories should provide value to the end user. It can be a new feature, an improvement to an existing feature.<br>
-- Estimable: User Stories should be written in a way that allows us to estimate how long it will take to build the feature.<br>
-- Small: User Stories should focus on one small,specific task and not a huge chunk of work.<br>
-- Testable: We can check whether the feature works as expected for the user. <br>
-
-| User Story | Independent | Negotiable | Valuable | Estimable | Small | Testable |
-|------------|-------------|------------|----------|-----------|-------|----------|
-| 1          | X           | X          | X        | X         | X     | X        |
-| 2          | X           | X          | X        | X         | X     | X        |
-| 3          | X           | X          | X        | X         | X     | X        |
-| 4          | X           | X          | X        | X         | X     | X        |
-| 5          | X           | X          | X        | X         | X     | X        |
-
 #### Release Plan
 ***Scopeboxed or Timeboxed plan?***<br> 
 Timeboxed plan will be more suitable as i'm not sure what other products can be developed besides a predictive model and working within a deadline makes the project more efficient.
 
-Release Goal: Build a predictive model by 30 Dec 2024 and build other products by 7 Jan 2025. <br>
+Release Goal: Build a predictive model by 24 Jan 2025 and build other products by 31 Jan 2025. <br>
 Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 
 | Task                      | Estimated Date | Status |
 |---------------------------|----------------|--------|
-| Vision Statement          | 23 Dec         |        |
-| User Stories              | 23 Dec         |        |
-| Release Plan              | 24 Dec         |        |
-| Kanban board              | 24 Dec         |        |
-| Version Control Setup     | 24 Dec         |        |
-| Coding Standards          | 24 Dec         |        |
+| User Stories              | 17 Jan         | Done   |
+| Release Plan              | 17 Jan         | Done   |
+| Kanban board              | 17 Jan         | Done   |
+| Business Model Canvas     | 17 Jan         | Done   |
+| Version Control Setup     | 17 Jan         | Todo   |
 | Testing                   | -              |        |
 | CI/CD with Github Actions | -              |        |
 | Refactoring               | -              |        |
 | Documentation             | -              |        |
-| Data Pipeline             | 25 Dec         |        |
-| Data Preprocessing        | 27 Dec         |        |
-| EDA Analysis              | 29 Dec         |        |
-| Model Selection           | 30 Dec         |        |
-| Evaluate Model            | 30 Dec         |        |
-| ML API                    | 1 Jan          |        |
-| Dashboard                 | 2 Jan          |        |
-| Retail Sector Analysis    | 3 Jan          |        |
-| Financial Modeling        | 4 Jan          |        |
-| Chatbot                   | 7 Jan          |        |
+| Data Pipeline             | Optional       |        |
+| Data Preprocessing        | 17 Jan         | Todo   |
+| EDA Analysis              | ?? Jan         |        |
+| Model Selection           | ?? Jan         |        |
+| Evaluate Model            | ?? Jan         |        |
+| Dashboard                 | ?? Jan         |        |
+| Retail Sector Analysis    | ?? Jan         |        |
+| Financial Modeling        | ?? Jan         |        |
+| Chatbot                   | ?? Jan         |        |
 
