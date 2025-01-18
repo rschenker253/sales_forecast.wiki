@@ -36,3 +36,13 @@ One Hot Encoding is chosen as the categories do not have any order or pattern <b
 | One Hot Encoding | Suitable for nominal categories                        |
 | Label Encoding   | Suitable for ordinal categories                        |
 | Ordinal Encoding | Encodes ordinal categories based on a predefined order |
+
+***Handling Outliers*** <br>
+Interquartile Range is chosen as the data is not normally distributed  <br>
+| Method              | When to use                                 |
+|---------------------|---------------------------------------------|
+| Z-Score             | Data with normal distribution               |
+| Interquartile Range | Data with not normal distribution           |
+| Isolation Forest    | Large datasets                              |
+
+#### Exploratory Data Analysis
