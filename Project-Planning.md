@@ -95,13 +95,13 @@ Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 | Release Plan              | 17 Jan         | Done   |
 | Kanban board              | 17 Jan         | Done   |
 | Business Model Canvas     | 17 Jan         | Done   |
-| Version Control Setup     | 17 Jan         | Todo   |
+| Version Control Setup     | 17 Jan         | Done   |
 | Testing                   | -              |        |
 | CI/CD with Github Actions | -              |        |
 | Refactoring               | -              |        |
 | Documentation             | -              |        |
 | Data Pipeline             | Optional       |        |
-| Data Preprocessing        | 17 Jan         | Todo   |
+| Data Preprocessing        | 18 Jan         | Todo   |
 | EDA Analysis              | ?? Jan         |        |
 | Model Selection           | ?? Jan         |        |
 | Evaluate Model            | ?? Jan         |        |
