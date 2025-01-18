@@ -18,7 +18,21 @@ As the percentage of missing values in total_orders column are 0.0013%, they are
 ![dataframe_missing_values_50](https://github.com/user-attachments/assets/ba48e356-38ea-46be-a1d8-120fa75150a0)
 
 ***Normalize data*** <br>
+Before deciding on the method, we must first check the data distribution <br>
+Min Max Scaling is chosen as the data distribution is not evenly distributed. 
+
+![histogram_40](https://github.com/user-attachments/assets/2a05c452-806b-498a-b172-e801cd096f95)
+
 | Method          | When to use                                          |
 |-----------------|------------------------------------------------------|
 | Min Max Scaling | Data does not have normal distribution KNN algo      |
 | Standardization | Data have normal distribution Linear regression algo |
+
+***Encoding Categorical values*** <br>
+One Hot Encoding is chosen as the categories do not have any order or pattern <br>
+
+| Method           | When to use                                            |
+|------------------|--------------------------------------------------------|
+| One Hot Encoding | Suitable for nominal categories                        |
+| Label Encoding   | Suitable for ordinal categories                        |
+| Ordinal Encoding | Encodes ordinal categories based on a predefined order |
