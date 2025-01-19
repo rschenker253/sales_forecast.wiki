@@ -45,4 +45,14 @@ Interquartile Range is chosen as the data is not normally distributed  <br>
 | Interquartile Range | Data with not normal distribution           |
 | Isolation Forest    | Large datasets                              |
 
+
 #### Exploratory Data Analysis
+- Total orders over the years (2021-2023) <br>
+It have increased 30.5% in 2022 and 18.3% in 2023  <br>
+
+![total_orders_year_matplotlib](https://github.com/user-attachments/assets/c186faeb-9f3e-4d54-a6ff-283a27672d3d)
+
+- Total orders by months (2021-2023) <br>
+Dec, Nov, Oct have the most number of order as compared to the rest of the months <br>
+
+![total_orders_month_matplotlib](https://github.com/user-attachments/assets/2d586666-ed8f-4dde-974d-480a5f61cf98)
