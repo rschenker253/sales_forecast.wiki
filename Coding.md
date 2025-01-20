@@ -35,7 +35,17 @@ As the percentage of missing values in total_orders column are 0.0013%, they are
 | type_5_discount   | Yes as discounts may affect sales         |
 | type_6_discount   | Yes as discounts may affect sales         |
 | product_unique_id | No as it is just a unique id for inventory        |
-| name              |         |
+| name              | Yes as sales volume can be affected due to seasons        |
+| L1_category_name_en| ?         |
+| L2_category_name_en| ?         |
+| holiday            | Yes as sales volume can be affected due to seasons         |
+| shops_closed       | Yes as sales volume can be affected due to seasons         |
+| winter_school_holidays|Yes as sales volume can be affected due to seasons         |
+| solution_id        | No as it is just a unique id         |
+| month              | ?        |
+| year               | ?         |
+| sales_total        | No         |
+
 
 ***Normalize data*** <br>
 Before deciding on the method, we must first check the data distribution <br>
