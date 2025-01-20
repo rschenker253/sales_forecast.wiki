@@ -46,6 +46,12 @@ As the percentage of missing values in total_orders column are 0.0013%, they are
 | year               | ?         |
 | sales_total        | No as this is not necessary  |
 
+***Simple Random Sampling of data*** <br>
+I have used a sample of 30% <br>
+Sampling of the data is necessary as it will help to reduce the memory used and resolve the error below when trying to encode categorical features
+
+![memory_error](https://github.com/user-attachments/assets/7aa045aa-4c1d-44ca-ae5a-a4d8a661aa44)
+
 
 ***Normalize data*** <br>
 Before deciding on the method, we must first check the data distribution <br>
