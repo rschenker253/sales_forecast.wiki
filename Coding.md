@@ -20,21 +20,21 @@ As the percentage of missing values in total_orders column are 0.0013%, they are
 ***Which features are useful?*** <br>
 | Columns           | Useful? |
 |-------------------|---------|
-| unique_id         |         |
-| date              |         |
-| warehouse         |         |
-| total_orders      |         |
-| sales             |         |
-| sell_price_main   |         |
-| availability      |         |
-| type_0_discount   |         |
-| type_1_discount   |         |
-| type_2_discount   |         |
-| type_3_discount   |         |
-| type_4_discount   |         |
-| type_5_discount   |         |
-| type_6_discount   |         |
-| product_unique_id |         |
+| unique_id         | No as it is just a unique id for inventory         |
+| date              | Yes as the day can affect the sales volume (holiday/weekend)        |
+| warehouse         | ?        |
+| total_orders      | Yes as |
+| sales             | Yes as this will be the target variable used for prediction        |
+| sell_price_main   | Yes as        |
+| availability      | ?        |
+| type_0_discount   | Yes as discounts may affect sales        |
+| type_1_discount   | Yes as discounts may affect sales         |
+| type_2_discount   | Yes as discounts may affect sales         |
+| type_3_discount   | Yes as discounts may affect sales         |
+| type_4_discount   | Yes as discounts may affect sales         |
+| type_5_discount   | Yes as discounts may affect sales         |
+| type_6_discount   | Yes as discounts may affect sales         |
+| product_unique_id | No as it is just a unique id for inventory        |
 | name              |         |
 
 ***Normalize data*** <br>
