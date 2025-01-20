@@ -17,6 +17,26 @@ As the percentage of missing values in total_orders column are 0.0013%, they are
 
 ![dataframe_missing_values_50](https://github.com/user-attachments/assets/ba48e356-38ea-46be-a1d8-120fa75150a0)
 
+***Which features are useful?*** <br>
+| Columns           | Useful? |
+|-------------------|---------|
+| unique_id         |         |
+| date              |         |
+| warehouse         |         |
+| total_orders      |         |
+| sales             |         |
+| sell_price_main   |         |
+| availability      |         |
+| type_0_discount   |         |
+| type_1_discount   |         |
+| type_2_discount   |         |
+| type_3_discount   |         |
+| type_4_discount   |         |
+| type_5_discount   |         |
+| type_6_discount   |         |
+| product_unique_id |         |
+| name              |         |
+
 ***Normalize data*** <br>
 Before deciding on the method, we must first check the data distribution <br>
 Min Max Scaling is chosen as the data distribution is not evenly distributed. 
