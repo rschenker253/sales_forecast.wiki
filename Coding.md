@@ -23,9 +23,9 @@ As the percentage of missing values in total_orders column are 0.0013%, they are
 | unique_id         | No as it is just a unique id for inventory         |
 | date              | Yes as the day can affect the sales volume (holiday/weekend)        |
 | warehouse         | ?        |
-| total_orders      | Yes as |
+| total_orders      | Yes as this is one of the main features used for prediction  |
 | sales             | Yes as this will be the target variable used for prediction        |
-| sell_price_main   | Yes as this is one of the main features that will affect sales volume        |
+| sell_price_main   | Yesas this is one of the main features used for prediction        |
 | availability      | ?        |
 | type_0_discount   | Yes as discounts may affect sales        |
 | type_1_discount   | Yes as discounts may affect sales         |
