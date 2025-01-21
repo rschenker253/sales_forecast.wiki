@@ -125,7 +125,7 @@ Placeholder
 ***Support Vector Machines*** <br>
 Placeholder
 
-***Vector Autoregression** <br>
+***Vector Autoregression*** <br>
 Placeholder
 
 ***Error Correction Models*** <br>
