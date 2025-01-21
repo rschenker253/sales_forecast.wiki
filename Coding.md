@@ -92,3 +92,30 @@ It have increased 30.5% in 2022 and 18.3% in 2023  <br>
 Dec, Nov, Oct have the most number of order as compared to the rest of the months <br>
 
 ![total_orders_month_matplotlib](https://github.com/user-attachments/assets/2d586666-ed8f-4dde-974d-480a5f61cf98)
+
+
+#### Model Selection
+***Time Series Model (Simple Moving Average)*** <br>
+Placeholder
+***Time Series Model (Exponential Smoothing)*** <br>
+Placeholder
+***Time Series Model (ARIMA)*** <br>
+Placeholder
+***Time Series Model (SARIMA)*** <br>
+Placeholder
+***Linear Regression Model*** <br>
+Placeholder
+***Decision Trees*** <br>
+Placeholder
+***Random Forests*** <br>
+Placeholder
+***Gradient Boosting Machines*** <br>
+Placeholder
+***Neural Networks*** <br>
+Placeholder
+***Support Vector Machines*** <br>
+Placeholder
+***Vector Autoregression** <br>
+Placeholder
+***Error Correction Models*** <br>
+Placeholder
