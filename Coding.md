@@ -94,39 +94,24 @@ Dec, Nov, Oct have the most number of order as compared to the rest of the month
 ![total_orders_month_matplotlib](https://github.com/user-attachments/assets/2d586666-ed8f-4dde-974d-480a5f61cf98)
 
 
-#### Model Selection
-***Time Series Model (Simple Moving Average)*** <br>
+#### Model Selection for time-series forecasting
+***Stats Model (Naive Forecasting)*** <br>
+Naive Item Forecasting predicts the sales of each item for next x days based on the last observed sales  <br>
+As the last observed date is 2 June 24, the next 14 days sales for each item will be the same as sales in 2 June 24 <br>
+This method is not suitable as it assumes that sales will be constant and does not take seasonality (holidays) into account  <br>
+
+***Stats Model (Simple Moving Average)*** <br>
+Simple moving average takes the average of sales by number of periods <br> 
+This method is not suitable as it does not take seasonality (holidays) into account  <br>
+
+***Stats Model (Simple Exponential Smoothing)*** <br>
+This method is not suitable as it does not take seasonality (holidays) into account  <br>
+
+***Stats Model (Holt-Winters Seasonal Method)*** <br>
+Holt-Winters Seasonal model takes seasonal and trends into account <br>
+This method is not suitable as it is suitable for consistent seasonal pattern as u can see in the forecast below <br>
+![sales](https://github.com/user-attachments/assets/86208670-5a0d-41d4-956e-b701d0abbed3)
+
+***Stats Model (Sarima)*** <br>
 Placeholder
 
-***Time Series Model (Exponential Smoothing)*** <br>
-Placeholder
-
-***Time Series Model (ARIMA)*** <br>
-Placeholder
-
-***Time Series Model (SARIMA)*** <br>
-Placeholder
-
-***Linear Regression Model*** <br>
-Placeholder
-
-***Decision Trees*** <br>
-Placeholder
-
-***Random Forests*** <br>
-Placeholder
-
-***Gradient Boosting Machines*** <br>
-Placeholder
-
-***Neural Networks*** <br>
-Placeholder
-
-***Support Vector Machines*** <br>
-Placeholder
-
-***Vector Autoregression*** <br>
-Placeholder
-
-***Error Correction Models*** <br>
-Placeholder
