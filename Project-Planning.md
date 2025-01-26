@@ -8,6 +8,11 @@
 - Minimize waste and streamline operations, making our e-grocery services more sustainable and efficient.
 - Enhance customer service and contribute to Rohlik mission of sustainable and efficient e-grocery delivery.
 
+***Assumptions about the problem***<br> 
+- Higher orders and sales during holidays and dicounts <br>
+- Meat and Fish will have the highest order compared to other categories like bread and fruit & vegetable as it have the shortest shelf life <br>
+- Certain items will be affected by holidays and winter season <br>
+
 #### Business Model 
 ***What is the business about?***<br> 
 Rohlik Group is an online grocery store in Europe.
