@@ -112,6 +112,12 @@ Holt-Winters Seasonal model takes seasonal and trends into account <br>
 This method is not suitable as it is suitable for consistent seasonal pattern as u can see in the forecast below <br>
 ![sales](https://github.com/user-attachments/assets/86208670-5a0d-41d4-956e-b701d0abbed3)
 
-***Stats Model (Sarima)*** <br>
+***Stats Model (Sarimax)*** <br>
+Sarimax is used instead of Sarima as it was taking too long to process the model <br>
+Sarimax is able to account for seasonality, trends and also account for external variables that may influence sales such as holidays etc <br>
 Placeholder
+
+***Model (Prophet)*** <br>
+Placeholder
+
 
