@@ -81,8 +81,21 @@ Interquartile Range is chosen as the data is not normally distributed  <br>
 | Interquartile Range | Data with not normal distribution           |
 | Isolation Forest    | Large datasets                              |
 
+***Correlation Matrix*** <br>
+![correlation_matrix_30](https://github.com/user-attachments/assets/e50b63aa-850b-451d-ac3a-4c3e282e439b)
+
+It shows that holidays and shop_closed columns are highly co-related with a value of 0.78.
+
+Although these two features are highly-correlated but both features are needed as the model needs to analyze in the event of a holiday but the shops are still open, does this scenario affect sales?  
+
+***Check Skew Distribution in dataset*** <br>
+
+![skew_data](https://github.com/user-attachments/assets/db2b428f-8cd4-4a25-adcf-231927e31a49)
+
+Although 88% of the columns are skewed, i choose to remain it as it is due to 2 reasons, we will not be using regression type models as it is not co-related and the skewness observed in the column are natural
 
 #### Exploratory Data Analysis
+
 - Total orders over the years (2021-2023) <br>
 It have increased 30.5% in 2022 and 18.3% in 2023  <br>
 
