@@ -135,4 +135,5 @@ Placeholder
 
 
 ***Evaluate ML Performance Metric*** <br>
+It will be evaluated using the weighted mean absolute error between the predicted sales and actual sales
 
