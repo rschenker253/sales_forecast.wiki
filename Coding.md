@@ -127,9 +127,9 @@ This method is not suitable as it is suitable for consistent seasonal pattern as
 ![holt_seasonal_forecast](https://github.com/user-attachments/assets/6991fb65-4541-46aa-9671-72582d4e53b0)
 
 ***Model (Prophet)*** <br>
-Placeholder
+Placeholder <br>
+This method is <br>
+![prophet_sales](https://github.com/user-attachments/assets/3e7430b9-6993-4453-afb9-aa8acd06c197)
 
 
-***Evaluate ML Performance Metric*** <br>
-It will be evaluated using the weighted mean absolute error between the predicted sales and actual sales
 
