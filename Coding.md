@@ -119,16 +119,12 @@ This method is not suitable as it does not take seasonality (holidays) into acco
 
 ***Stats Model (Simple Exponential Smoothing)*** <br>
 This method is not suitable as it does not take seasonality (holidays) into account  <br>
+![ses](https://github.com/user-attachments/assets/65fbc29f-97fe-4c39-981f-1e34e1e66246)
 
 ***Stats Model (Holt-Winters Seasonal Method)*** <br>
 Holt-Winters Seasonal model takes seasonal and trends into account <br>
 This method is not suitable as it is suitable for consistent seasonal pattern as u can see in the forecast below <br>
-![sales](https://github.com/user-attachments/assets/86208670-5a0d-41d4-956e-b701d0abbed3)
-
-***Stats Model (Sarimax)*** <br>
-Sarimax is used instead of Sarima as it was taking too long to process the model <br>
-Sarimax is able to account for seasonality, trends and also account for external variables that may influence sales such as holidays etc <br>
-Placeholder
+![holt_seasonal_forecast](https://github.com/user-attachments/assets/6991fb65-4541-46aa-9671-72582d4e53b0)
 
 ***Model (Prophet)*** <br>
 Placeholder
