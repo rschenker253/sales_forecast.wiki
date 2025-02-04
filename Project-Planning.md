@@ -115,3 +115,6 @@ Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 | Financial Modeling        | ?? Jan         |        |
 | Chatbot                   | ?? Jan         |        |
 
+#### Computer Architecture
+***3 Tier Architecture***<br> 
+- 
