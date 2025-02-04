@@ -131,5 +131,8 @@ Prophet models model is designed to handle data that exhibits seasonal patterns 
 This method is chosen as it is fast and able to predict short-term and long-term <br>
 ![prophet_sales](https://github.com/user-attachments/assets/3e7430b9-6993-4453-afb9-aa8acd06c197)
 
+#### Regression Metrics 
+Evaluation is not possible as we do not have the actual values to compare the accuracy of the model <br>
+
 
 
