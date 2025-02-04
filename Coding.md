@@ -122,13 +122,13 @@ This method is not suitable as it does not take seasonality (holidays) into acco
 ![ses](https://github.com/user-attachments/assets/65fbc29f-97fe-4c39-981f-1e34e1e66246)
 
 ***Stats Model (Holt-Winters Seasonal Method)*** <br>
-Holt-Winters Seasonal model takes seasonal and trends into account <br>
-This method is not suitable as it is suitable for consistent seasonal pattern as u can see in the forecast below <br>
+Holt-Winters Seasonal model ??? <br>
+This method is ?? <br>
 ![holt_seasonal_forecast](https://github.com/user-attachments/assets/6991fb65-4541-46aa-9671-72582d4e53b0)
 
 ***Model (Prophet)*** <br>
-Placeholder <br>
-This method is <br>
+Prophet models model is designed to handle data that exhibits seasonal patterns <br>
+This method is chosen as it is fast and able to predict short-term and long-term <br>
 ![prophet_sales](https://github.com/user-attachments/assets/3e7430b9-6993-4453-afb9-aa8acd06c197)
 
 
