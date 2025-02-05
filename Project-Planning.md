@@ -117,4 +117,7 @@ Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 
 #### Computer Architecture
 ***3 Tier Architecture***<br> 
-- 
+![computer_architecture(3)](https://github.com/user-attachments/assets/a48b2920-aecf-452b-be54-a33eb0c20d54)
+
+***How does it work?***<br> 
+- Placeholder 
