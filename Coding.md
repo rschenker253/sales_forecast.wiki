@@ -53,7 +53,30 @@ Sampling of the data is necessary as it will help to reduce the memory used and 
 ![memory_error](https://github.com/user-attachments/assets/7aa045aa-4c1d-44ca-ae5a-a4d8a661aa44)
 
 #### Exploratory Data Analysis
-***Check Correlations between numeric columns*** 
+***Check Correlations between numeric columns*** <br> 
+Product id and unique id, shops_closed and holidays have high-correlation with one another 
+
+![Figure_1](https://github.com/user-attachments/assets/4c72187b-8e65-4e1c-a174-8923b4056107)
+
+***Check Correlations with target variable only***  <br> 
+None of the numeric columns have high-correlation with the target variable (sales) 
+
+![Screenshot 2025-02-06 151148](https://github.com/user-attachments/assets/360934a5-5a3c-4ee3-8a18-5cffa60c9551)
+
+***Univariate plot (Box and Whisker Plot)*** <br>
+Placeholder 
+
+![box_whisker](https://github.com/user-attachments/assets/79d08fb9-7385-4576-8098-d6fae5cde7cf)
+
+***Univariate plot (Histogram)*** <br>
+Placeholder 
+
+![histogram](https://github.com/user-attachments/assets/7dde5e98-5274-4b7a-b542-0831ebd2cf1b)
+
+***Total Sales Percentage by Warehouse*** <br>
+Placeholder
+
+![warehouse_sales](https://github.com/user-attachments/assets/786c8191-7dc8-46cf-929d-84a86b979d4b)
 
 
 
