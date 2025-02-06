@@ -52,6 +52,10 @@ Sampling of the data is necessary as it will help to reduce the memory used and 
 
 ![memory_error](https://github.com/user-attachments/assets/7aa045aa-4c1d-44ca-ae5a-a4d8a661aa44)
 
+#### Exploratory Data Analysis
+***Check Correlations between numeric columns*** 
+
+
 
 ***Normalize data*** <br>
 Before deciding on the method, we must first check the data distribution <br>
