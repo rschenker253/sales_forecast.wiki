@@ -79,6 +79,38 @@ Placeholder
 ![warehouse_sales](https://github.com/user-attachments/assets/786c8191-7dc8-46cf-929d-84a86b979d4b)
 
 
+***Sales Trend by over time*** <br>
+Placeholder
+
+![sales](https://github.com/user-attachments/assets/601d628e-a484-4133-bce1-3aa22637bc15)
+
+
+***Sales Trend by Warehouse*** <br>
+Placeholder
+
+![bruno_1](https://github.com/user-attachments/assets/35e0ab2a-156d-4b01-a982-1ee128e9f821)
+
+![budapest_1](https://github.com/user-attachments/assets/a2abc4f1-af6a-4aea-bb2d-8548053a3a48)
+
+![frankfurt_1](https://github.com/user-attachments/assets/a72985b9-2984-41c1-99fb-2dc39b62742f)
+
+![munich_1](https://github.com/user-attachments/assets/2a5b9b2c-a484-4e0a-9526-af52389aa1b4)
+
+![prague_1](https://github.com/user-attachments/assets/9a478759-a36b-4d2c-aa40-4c37f222bd1a)
+
+![prague_2](https://github.com/user-attachments/assets/628d0029-436b-4399-b600-e6cf64cb1e55)
+
+![prague_3](https://github.com/user-attachments/assets/e2f07ac8-5b19-4861-a699-887d148d3a44)
+
+***Sales & Total Orders by Year/Month/Day*** <br>
+Placeholder
+
+![total_year](https://github.com/user-attachments/assets/0b985491-000d-47e1-bbe4-2bc2f4f1647f)
+
+![total_month](https://github.com/user-attachments/assets/5dcbbf05-1093-49c4-83da-64c3061a8307)
+
+![total_day](https://github.com/user-attachments/assets/1ce7b9a2-0be2-451b-8162-6dd85d8ed464)
+
 
 ***Normalize data*** <br>
 Before deciding on the method, we must first check the data distribution <br>
