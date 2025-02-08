@@ -147,23 +147,16 @@ It shows that holidays and shop_closed columns are highly co-related with a valu
 
 Although these two features are highly-correlated but both features are needed as the model needs to analyze in the event of a holiday but the shops are still open, does this scenario affect sales?  
 
-***Check Skew Distribution in dataset*** <br>
+#### Feature Selection
+***Anova Test*** <br>
+Placeholder
 
-![skew_data](https://github.com/user-attachments/assets/db2b428f-8cd4-4a25-adcf-231927e31a49)
+![anova_test(1)](https://github.com/user-attachments/assets/28d43197-c1f4-49eb-8518-6e56c49a726e)
 
-Although 88% of the columns are skewed, i choose to remain it as it is due to 2 reasons, we will not be using regression type models as it is not co-related and the skewness observed in the column are natural
+***Mutual Info*** <br>
+Placeholder
 
-#### Exploratory Data Analysis
 
-- Total orders over the years (2021-2023) <br>
-It have increased 30.5% in 2022 and 18.3% in 2023  <br>
-
-![total_orders_year_matplotlib](https://github.com/user-attachments/assets/c186faeb-9f3e-4d54-a6ff-283a27672d3d)
-
-- Total orders by months (2021-2023) <br>
-Dec, Nov, Oct have the most number of order as compared to the rest of the months <br>
-
-![total_orders_month_matplotlib](https://github.com/user-attachments/assets/2d586666-ed8f-4dde-974d-480a5f61cf98)
 
 
 #### Model Selection for time-series forecasting
