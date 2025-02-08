@@ -25,7 +25,7 @@ As the percentage of missing values in total_orders column are 0.0013%, they are
 | warehouse         | ?        |
 | total_orders      | Yes as this is one of the main features used for prediction  |
 | sales             | Yes as this will be the target variable used for prediction        |
-| sell_price_main   | Yesas this is one of the main features used for prediction        |
+| sell_price_main   | Yes as this is one of the main features used for prediction        |
 | availability      | ?        |
 | type_0_discount   | Yes as discounts may affect sales        |
 | type_1_discount   | Yes as discounts may affect sales         |
