@@ -1,3 +1,7 @@
+#### Schedule a fixed time to run the script
+Task Scheduler is the most suitable method to run the script on the background compared to python libraries such as scheduler etc <br>
+I've created a task and tried running it but the script doesn't work
+
 #### Data Preprocessing
 There are a few steps in it
 - Identify which data are useful and not useful <br> 
