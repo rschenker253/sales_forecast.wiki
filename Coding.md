@@ -156,7 +156,11 @@ Placeholder
 ***Mutual Info*** <br>
 Placeholder
 
+![mutual_info(1)](https://github.com/user-attachments/assets/7e062144-d450-4c03-a933-0665eb297ae1)
 
+
+#### Evaluate Machine Learning Models (K-Fold Cross Validation)
+Placeholder
 
 
 #### Model Selection for time-series forecasting
