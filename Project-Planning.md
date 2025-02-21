@@ -121,3 +121,42 @@ Release Timeline: 1 week (Predictive Model). 2 weeks (Others) <br>
 
 ***How does it work?***<br> 
 - Placeholder 
+
+#### Database 
+##### Conceptual Data Model 
+***Entities***<br> 
+- Users, Items , Holidays , Warehouse
+
+***Attributes***
+
+| Users            	| Items            	| Holidays               	| Warehouse                 
+|------------------	|------------------	|------------------------	| ------------------------	
+| Delivery address 	| Availability     	| Date                   	| Purchase Date                        
+| Email address    	| Category         	| Holiday name           	| Purchase price              
+| Membership       	| Date             	| Holiday                	| Item                        
+| Password         	| Discount type    	| Shops closed           	| Item quantity                 
+| Payment details       | Item             	| School holidays        	| Item unique id               
+| Name                 	| Item quantity    	| Winter school holidays 	| Unique id                             
+|                  	| Item description 	|                        	| Expiry date                             
+|                  	| Item unique id   	|                        	|                               
+|                  	| Total orders     	|                        	|                               
+|                  	| Sales            	|                        	|                               
+|                  	| Unique id        	|                        	|                               
+|                  	| Warehouse        	|                        	|                               
+
+***Relationships***<br> 
+- Many to Many Relationship
+- User can purchase more than one item and Items can be bought from one or more users 
+- One or more items can be on promotion during holidays
+- One or more items can be stored in one or more warehouses
+
+***Diagram***<br> 
+![conceptual_data_model(1)](https://github.com/user-attachments/assets/a343d877-35f6-4045-ab99-2b853614ee58)
+
+##### Logical Data Model
+***Diagram***<br> 
+![data_model(1)](https://github.com/user-attachments/assets/20faea3e-28db-4664-8089-3a76ae7909b0)
+
+##### Physical Data Model
+***Diagram***<br> 
+- Placeholder
